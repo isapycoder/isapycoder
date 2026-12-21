@@ -13,3 +13,9 @@ Python - Linux - Git - GitHub - SQL
 ## Contato
 
 - [LinkedIn](https://www.linkedin.com/in/isabel-c-oliveira)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isapycoder/isapycoder/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isapycoder/isapycoder/output/github-contribution-grid-snake.svg">
+  <img alt="Cobrinha comendo minhas contribuições no GitHub" src="https://raw.githubusercontent.com/isapycoder/isapycoder/output/github-contribution-grid-snake.svg">
+</picture>
