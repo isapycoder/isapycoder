@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou a Isabel Cristina 👋
 
-<!--
-**isapycoder/isapycoder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Banco de Dados, em formação em Cibersegurança, com foco no aprendizado contínuo e na especialização em segurança da informação.
 
-Here are some ideas to get you started:
+## Meus projetos
+- [Simulação de Malware em Python](https://github.com/isapycoder/simulacao-malware-python)
+- [GuardAI - Agente de Cibersegurança](https://github.com/isapycoder/guardAI-agent)
+ 
+## Tecnologias que estou aprendendo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python - Linux - Git - GitHub - SQL
+
+## Contato
+
+- [LinkedIn](https://www.linkedin.com/in/isabel-c-oliveira)
